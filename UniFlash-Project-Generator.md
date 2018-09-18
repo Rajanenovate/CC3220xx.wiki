@@ -1,6 +1,3 @@
-UniFlash Project Generator
-======
-
 Description
 -----------
 
